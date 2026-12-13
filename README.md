@@ -56,3 +56,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-time-series-data-hub) | [README](https://github.com/simoouahbiGHALINOA/eco-time-series-data-hub#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-time-series-data-hub/blob/main/LICENSE)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Time Series Data Hub** - Time Series Data Hub is an ECO-SYS project concept for Analytics and data systems, documented in a dedicated repository.
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-time-series-data-hub/](https://simoouahbighalinoa.github.io/eco-time-series-data-hub/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
