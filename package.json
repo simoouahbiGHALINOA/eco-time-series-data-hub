@@ -1,5 +1,5 @@
 {
-  "name": "eco-time-series-data-hub",
+  "name": "@eco/time-series-data-hub",
   "version": "1.0.0",
   "private": true,
   "type": "module",
